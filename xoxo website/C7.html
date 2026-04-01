@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XOXO Healthy Cafe</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9f9f9;
+}
+
+/* HERO */
+header {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url('cafe.jpg') center/cover;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+header h1 {
+  font-size: 38px;
+  margin: 0;
+}
+
+/* NAV */
+nav {
+  background: #1e3d2f;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* SECTION */
+section {
+  padding: 30px 15px;
+  text-align: center;
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 90%;
+  max-width: 300px;
+  margin: 10px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* CONTACT */
+a {
+  color: #1e3d2f;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* MAP */
+.map {
+  width: 100%;
+  height: 300px;
+  border: none;
+}
+
+/* FLOAT BUTTONS */
+.float-buttons {
+  position: fixed;
+  bottom: 20px;
+  right: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  padding: 12px;
+  border-radius: 50%;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.whatsapp { background: green; }
+
+.instagram {
+  background: white;
+}
+
+.instagram img {
+  width: 22px;
+  height: 22px;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: white;
+  padding: 15px;
+}
+
+/* RESPONSIVE */
+@media(min-width: 768px){
+  header h1 { font-size: 50px; }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+ <img src="logo.png" style="width:120px; margin-bottom:10px;">
+<p>Fresh • Healthy • Delicious</p> 
+</header>
+
+<nav>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="gallery">
+  <h2>Our Cafe & Food</h2>
+  <div class="gallery">
+
+    <!-- Replace these with Google images -->
+    <img src="cafe1.jpg">
+    <img src="cafe2.jpg">
+    <img src="cafe3.jpg">
+    <img src="cafe4.jpg">
+    <img src="cafe5.jpg">
+    <img src="cafe6.jpg">
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📞 96673 08555</p>
+
+  <p>
+    <a href="https://maps.app.goo.gl/dfoQMHkEAx9bW8ec8?g_st=ac" target="_blank">
+      📍 Open in Google Maps
+    </a>
+  </p>
+
+  <p>
+    <a href="https://www.instagram.com/xoxohealthycafe" target="_blank">
+      📸 Visit Instagram
+    </a>
+  </p>
+</section>
+
+<!-- MAP -->
+<iframe 
+  class="map"
+  src="https://maps.google.com/maps?q=XOXO%20Healthy%20Cafe&t=&z=15&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+<footer>
+  <p>© XOXO Healthy Cafe</p>
+</footer>
+
+<!-- FLOAT BUTTONS -->
+<div class="float-buttons">
+  <a class="btn whatsapp" href="https://wa.me/919667308555">💬</a>
+
+  <a class="btn instagram" href="https://www.instagram.com/xoxohealthycafe">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png">
+  </a>
+</div>
+
+</body>
+</html>
